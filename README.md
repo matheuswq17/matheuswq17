@@ -39,8 +39,6 @@ I work on prostate segmentation, lesion detection and risk estimates for individ
 
 I’m interested in how computer vision models handle scans from different MRI systems, how to present uncertainty to radiologists and how to keep 3D viewers responsive while AI models run.
 
-<img src="assets/terrain.svg" width="100%" alt="">
-
 <h3 align="center">Connect with me</h3>
 
 <p align="center"><a href="https://www.linkedin.com/in/toledo-matheus"><img src="assets/linkedin.svg" alt="LinkedIn" height="38"></a> <a href="mailto:matheusxavi57@gmail.com"><img src="assets/email.svg" alt="Email" height="38"></a> <a href="https://araratdiagnostics.com/"><img src="assets/ararat-link.svg" alt="ARARAT" height="38"></a> </p>
