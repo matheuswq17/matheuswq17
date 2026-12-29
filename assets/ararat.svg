@@ -31,8 +31,9 @@
 </clipPath>
 </defs>
 </g>
-<g stroke="white" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" transform="translate(46 201)">
-<path d="M2 8Q10 -1 18 8M7 2Q11 -2 15 2M0 18Q7 6 16 18ZM12 10l7 6"/>
-<path transform="translate(152)" d="M0 1h3v3H0zM0 8h3v3H0zM0 15h3v3H0zM7 2.5h11M7 9.5h11M7 16.5h11"/>
-<g transform="translate(274 10)"><circle r="8"/><path d="M-11 0h5M6 0h5M0 -11v5M0 6v5"/></g></g>
-<g fill="white" font-family="Arial,sans-serif" font-size="21"><text x="78" y="218">Viewer</text><text x="229" y="218">Hub</text><text x="342" y="218">Model</text></g></svg>
+<g stroke="white" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt"><g transform="translate(44 198)"><path d="M2.5 12C5 7.6 8.3 5.5 12 5.5C15.7 5.5 19 7.6 21.5 12C19 16.4 15.7 18.5 12 18.5C8.3 18.5 5 16.4 2.5 12Z" stroke-width="1.5" stroke-linejoin="round" stroke="white"/>
+<path d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z" stroke-width="1.5" stroke-linejoin="round" stroke="white"/>
+</g><g transform="translate(195 198)"><path d="M10 7H20M10 12H20M10 17H20"/><path d="M4 5.5H7V8.5H4V5.5ZM4 10.5H7V13.5H4V10.5ZM4 15.5H7V18.5H4V15.5Z"/></g><g transform="translate(308 198)"><path d="M3.5 19.5H20.5" stroke-width="1.5" stroke-linejoin="round" stroke="white"/>
+<path d="M3.5 19.5C6.1 16.1 8.6 14.5 11.3 14.5C13.8 14.5 15.9 16.1 17.7 19.5" stroke-width="1.5" stroke-linejoin="round" stroke="white"/>
+<path d="M6.79999 12.6C9.09999 10 11.4 8.7 13.8 8.7C16 8.7 18 9.9 20 12.3" stroke-width="1.5" stroke-linejoin="round" stroke="white"/>
+<path d="M10.4 7C11.9 5.5 13.4 4.8 14.9 4.8C16.3 4.8 17.7 5.5 19.1 6.9" stroke-width="1.5" stroke-linejoin="round" stroke="white"/></g></g><g fill="white" font-family="Arial,sans-serif" font-size="21"><text x="78" y="218">Viewer</text><text x="229" y="218">Hub</text><text x="342" y="218">Model</text></g></svg>
